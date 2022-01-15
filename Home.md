@@ -8,8 +8,14 @@ This client will 'play a game'. We are given a number of agents and a graph. The
 The server has 16 cases of play, numbered 0 - 15. Some cases use the same graph, while some have the same number of agents.
 There are 4 graphs, and a maximum of 3 agents. We ran the server by the command <java -jar Ex4_Server_v0.0.jar n> with n being a number between 0 and 15.
 
-the sreen will show during the game the overall points of the agents, how much time is left in milliseconds
-scores:
+the sreen will show during the game the overall points of the agents, how much times the agents moved, and how much time is left in milliseconds.
+
+In the upper right side there is a stop button, that will stop the game midway if pressed.
+
+at the end of the game, the server print a json file containing information on your 'run'.
+the file contains a grade(overall points), number of agents moves during the game, the graph used and more.
+
+here are our scores: 
 
 0:
 {"GameServer":{"pokemons":1,"is_logged_in":false,"moves":297,"grade":147,"game_level":0,"max_user_level":-1,"id":0,"graph":"data/A0","agents":1}}					
@@ -60,28 +66,31 @@ scores:
 15:
 {"GameServer":{"pokemons":4,"is_logged_in":false,"moves":596,"grade":310,"game_level":15,"max_user_level":-1,"id":0,"graph":"data/A3","agents":1}}
 
-2:
+
+Here are some images of the game:
+
+level 2:
 
 ![](https://github.com/Alon-Elisha/Ex4-oop/blob/master/images/2.PNG)
 
 
-5:
+level 5:
 
 ![](https://github.com/Alon-Elisha/Ex4-oop/blob/master/images/5.PNG)
 
-11:
+level 11:
 
 ![](https://github.com/Alon-Elisha/Ex4-oop/blob/master/images/11.PNG)
 
-13:
+level 13:
 
 ![](https://github.com/Alon-Elisha/Ex4-oop/blob/master/images/13.PNG)
 
-14:
+level 14:
 
 ![](https://github.com/Alon-Elisha/Ex4-oop/blob/master/images/14.PNG)
 
-15:
+level 15:
 
 ![](https://github.com/Alon-Elisha/Ex4-oop/blob/master/images/15.PNG)
 
