@@ -29,4 +29,4 @@ Welcome to this project's wiki.
 
 video:
 
-![](https://github.com/Alon-Elisha/Ex4-oop/blob/master/images/more%20than%20one%20agent.mp4)
+https://github.com/Alon-Elisha/Ex4-oop/blob/master/images/more%20than%20one%20agent.mp4
