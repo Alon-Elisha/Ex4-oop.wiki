@@ -110,14 +110,13 @@ level 15:
 ![](https://github.com/Alon-Elisha/Ex4-oop/blob/master/images/15.PNG)
 
 
-It is easy to see tha levels 13,14 and 15 use the same graph, but each has a different number of agents. Also, level 5 has 1 agent while level 11 has 3. the cases are quite varied.
+It is easy to see that levels 13,14 and 15 use the same graph, but each has a different number of agents. Also, level 5 has 1 agent while level 11 has 3. the cases are quite varied.
 
 video:
 
-https://github.com/Alon-Elisha/Ex4-oop/blob/master/images/one%20agent.mp4.mov
 
 
-https://user-images.githubusercontent.com/6877923/115474571-03c75800-a23e-11eb-8096-8973aad5fa9f.mp4
+
 
 
 
