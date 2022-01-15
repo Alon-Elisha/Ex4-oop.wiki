@@ -18,42 +18,55 @@ the file contains a grade(overall points), number of agents moves during the gam
 here are our scores: 
 
 0:
+
 {"GameServer":{"pokemons":1,"is_logged_in":false,"moves":297,"grade":147,"game_level":0,"max_user_level":-1,"id":0,"graph":"data/A0","agents":1}}					
 
 1:
+
 {"GameServer":{"pokemons":2,"is_logged_in":false,"moves":596,"grade":521,"game_level":1,"max_user_level":-1,"id":0,"graph":"data/A0","agents":1}}
 
 2:
+
 {"GameServer":{"pokemons":3,"is_logged_in":false,"moves":298,"grade":349,"game_level":2,"max_user_level":-1,"id":0,"graph":"data/A0","agents":1}}
 
 3:
+
 {"GameServer":{"pokemons":4,"is_logged_in":false,"moves":596,"grade":511,"game_level":3,"max_user_level":-1,"id":0,"graph":"data/A0","agents":1}}
 
 4:
+
 {"GameServer":{"pokemons":5,"is_logged_in":false,"moves":298,"grade":289,"game_level":4,"max_user_level":-1,"id":0,"graph":"data/A1","agents":1}}
 
 5:
+
 {"GameServer":{"pokemons":6,"is_logged_in":false,"moves":596,"grade":761,"game_level":5,"max_user_level":-1,"id":0,"graph":"data/A1","agents":1}}
 
 6:
+
 {"GameServer":{"pokemons":1,"is_logged_in":false,"moves":298,"grade":85,"game_level":6,"max_user_level":-1,"id":0,"graph":"data/A1","agents":1}}
 
 7:
+
 {"GameServer":{"pokemons":2,"is_logged_in":false,"moves":596,"grade":387,"game_level":7,"max_user_level":-1,"id":0,"graph":"data/A1","agents":1}}
 
 8:
+
 {"GameServer":{"pokemons":3,"is_logged_in":false,"moves":298,"grade":130,"game_level":8,"max_user_level":-1,"id":0,"graph":"data/A2","agents":1}}
 
 9:
+
 {"GameServer":{"pokemons":4,"is_logged_in":false,"moves":596,"grade":511,"game_level":9,"max_user_level":-1,"id":0,"graph":"data/A2","agents":1}}
 
 10:
+
 {"GameServer":{"pokemons":5,"is_logged_in":false,"moves":298,"grade":198,"game_level":10,"max_user_level":-1,"id":0,"graph":"data/A2","agents":1}}
 
 11:
+
 {"GameServer":{"pokemons":6,"is_logged_in":false,"moves":596,"grade":1196,"game_level":11,"max_user_level":-1,"id":0,"graph":"data/A2","agents":3}} - id = 2, 26, 13
 
 12:
+
 {"GameServer":{"pokemons":1,"is_logged_in":false,"moves":298,"grade":40,"game_level":12,"max_user_level":-1,"id":0,"graph":"data/A3","agents":1}}
 
 13:
@@ -61,9 +74,11 @@ here are our scores:
 {"GameServer":{"pokemons":2,"is_logged_in":false,"moves":596,"grade":269,"game_level":13,"max_user_level":-1,"id":0,"graph":"data/A3","agents":2}}
 
 14:
+
 {"GameServer":{"pokemons":3,"is_logged_in":false,"moves":298,"grade":201,"game_level":14,"max_user_level":-1,"id":0,"graph":"data/A3","agents":3}} - id = 1, 35, 10
 
 15:
+
 {"GameServer":{"pokemons":4,"is_logged_in":false,"moves":596,"grade":310,"game_level":15,"max_user_level":-1,"id":0,"graph":"data/A3","agents":1}}
 
 
