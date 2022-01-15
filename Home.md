@@ -18,7 +18,6 @@ the file contains a grade(overall points), number of agents moves during the gam
 here are our scores: 
 
 0:
-
 {"GameServer":{"pokemons":1,"is_logged_in":false,"moves":297,"grade":147,"game_level":0,"max_user_level":-1,"id":0,"graph":"data/A0","agents":1}}					
 
 1:
