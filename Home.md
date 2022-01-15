@@ -3,8 +3,12 @@ In this project we are programming a client to play a "game" with a given server
 
 We connect to the server to start the game. after we start a scalable screen appears with a graph on it with nodes and edges, and circles on some of it's nodes that are 'agents'.
 
-This client will 'play a game'. we are given a number of agents and a graph. The agents can only move on the graph. On the edges of the graph there are 'pokemon', which the agents need to collect to earn points. we move the agents at maximum 10 times per seconds. when the agent is near a pokemon(near it on meaning on the same edge and close to one another), the pokemon will be 'caught', the points of the agent will rise accordingly with the value of the pokemon, and a new pokemon will appear on the edges of the graph.
+This client will 'play a game'. We are given a number of agents and a graph. The agents can only move on the graph. On the edges of the graph there are 'pokemon', which the agents need to collect to earn points. We move the agents at maximum 10 times per seconds. When the agent is near a pokemon(near it on meaning on the same edge and close to one another), the pokemon will be 'caught', the points of the agent will rise accordingly with the value of the pokemon, and a new pokemon will appear on the edges of the graph.
 
+The server has 16 cases of play, numbered 0 - 15. Some cases use the same graph, while some have the same number of agents.
+There are 4 graphs, and a maximum of 3 agents. We ran the server by the command <java -jar Ex4_Server_v0.0.jar n> with n being a number between 0 and 15.
+
+the sreen will show during the game the overall points of the agents, how much time is left in milliseconds
 scores:
 
 0:
