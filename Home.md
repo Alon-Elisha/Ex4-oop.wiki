@@ -12,10 +12,10 @@ the sreen will show during the game the overall points of the agents, how much t
 
 In the upper right side there is a stop button, that will stop the game midway if pressed.
 
-at the end of the game, the server print a json file containing information on your 'run'.
+at the end of the game, the server print a json file containing information on your 'run'. a 'score'.
 the file contains a grade(overall points), number of agents moves during the game, the graph used and more.
 
-here are our scores for every level : 
+here are our scores for every level: 
 
 level 0:
 
